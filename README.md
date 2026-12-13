@@ -32,11 +32,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST-CITE:START -->
+- [代码卷到头了，大模型要向其他行业“动刀”](https://blog.vanilla-chan.cn/2026/12/12/llm-beyond-code/), `2026-12-11 17:10`
 - [后端转 AI Infra 还来得及吗？和两位 CANN 讲师聊了聊求职与昇腾](https://blog.vanilla-chan.cn/2026/11/24/cann-bootcamp-conversations/), `2026-11-23 18:09`
 - [零刻GTi13Ultra进入BIOS切换显卡PCIe通道](https://blog.vanilla-chan.cn/2026/03/06/GTi13Ultra-BIOS-PCIe-Configuration/), `2026-03-05 21:42`
 - [Z-Image-Turbo进行LoRA微调流程](https://blog.vanilla-chan.cn/2026/02/14/Z-Image-Turbo-Finetune-LoRA/), `2026-02-14 15:53`
 - [解决Windows11端口被随机占用的问题](https://blog.vanilla-chan.cn/2026/02/13/fix-win11-port-occupied/), `2026-02-13 10:49`
-- [仅通过一句提示词，就可以让大模型变得更有创造力](https://blog.vanilla-chan.cn/2025/12/17/Verbalized-Sampling/), `2025-12-17 06:14`
 
 <!-- BLOG-POST-LIST-CITE:END -->
 
